@@ -44,11 +44,11 @@ const App = () => {
     };
 
     return (
-        <div className="min-h-screen bg-gray-100 font-sans p-4 sm:p-6 lg:p-8">
+        <div className="bg-gray-100 font-sans p-4 sm:p-6 lg:p-8">
             {/* --- হিরো সেকশন শুরু --- */}
             <section className="container mx-auto">
                 {/* টাইমলাইন বার */}
-                <div className="bg-blue-600 text-white p-2 rounded-xl mb-6 shadow-md flex items-center overflow-hidden">
+                <div className="bg-blue-600 text-white p-2 rounded-xl mb-6 flex items-center overflow-hidden">
                     {/* বাম দিকের সময় */}
                     <div className="flex-shrink-0 font-bold text-sm sm:text-base mr-4 pl-2">
                         {formatTime(currentTime)}
@@ -62,7 +62,7 @@ const App = () => {
                 </div>
 
                 {/* হিরো কন্টেন্ট */}
-                <div className="bg-white rounded-xl shadow-lg p-6 md:grid md:grid-cols-3 md:gap-8">
+                <div className="bg-white rounded-xl p-6 md:grid md:grid-cols-3 md:gap-8">
                     {/* বাম দিকের স্লাইডার (2/3 অংশ) */}
                     <div className="md:col-span-2 relative h-96 overflow-hidden rounded-xl">
                         {sliderImages.map((slide, index) => (

@@ -4,8 +4,8 @@ import React from 'react';
 // এটি About সেকশনের জন্য তৈরি করা প্রধান কম্পোনেন্ট।
 const App = () => {
     return (
-        <div className="min-h-screen bg-gray-100 font-sans p-4 sm:p-6 lg:p-8 flex items-center justify-center">
-            <section className="container mx-auto p-8 md:p-12 lg:p-16 bg-white rounded-xl shadow-lg">
+        <div className="bg-gray-100 font-sans p-4 sm:p-6 flex items-center justify-center">
+            <section className="container mx-auto p-8 md:p-12 lg:p-16 bg-white">
                 <h2 className="text-3xl font-bold text-gray-800 text-center mb-6">আমাদের সম্পর্কে</h2>
                 <div className="text-center text-gray-600 space-y-4">
                     <p className="leading-relaxed">
